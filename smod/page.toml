@@ -9,3 +9,11 @@ Commands: `/autologin`, `/autoregister`, `/al` and `/lmi`. Chat lines carry an a
 categories = ["utility"]
 homepage = "https://github.com/SkyeSlav/letmein"
 issues = "https://github.com/SkyeSlav/letmein/issues"
+
+[[screenshots]]
+path = "page/letmein-register.jpg"
+caption = "LetMeIn auto-registers on a fresh server after consent, then logs in"
+
+[[screenshots]]
+path = "page/letmein-status.jpg"
+caption = "Status on Valoria: saved password, consent and auto-detect settings"

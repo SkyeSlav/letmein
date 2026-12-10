@@ -26,7 +26,7 @@ build is the `.smod` below — the `.hmod` is frozen at 1.1.8, see
 
 > **Releases:** grab the ready-built file from the
 > [latest release](https://github.com/SkyeSlav/letmein/releases/latest)
-> — no build needed. `letmein-1.2.1.smod` is the Sunrise native build
+> — no build needed. `letmein-1.2.2.smod` is the Sunrise native build
 > (SDK `814d486a`, game 26.3). It loads on Starling 0.9.1.
 
 - **Auto Login on Join** — when a password is saved for the server and
@@ -72,11 +72,11 @@ Manual triggers are the slash commands `/autologin` and `/autoregister`.
 
 ## Install
 
-### Sunrise (`.smod`, 1.2.1)
+### Sunrise (`.smod`, 1.2.2)
 
 Targets Starling; also compatible with Sunrise (Starling's upstream).
 
-Download `letmein-1.2.1.smod` from the
+Download `letmein-1.2.2.smod` from the
 [latest release](https://github.com/SkyeSlav/letmein/releases/latest),
 then install it in the Sunrise launcher: Mods > Installed > Add from
 source > Local `.smod` file. Or copy it into the instance's
@@ -94,7 +94,7 @@ Build it from this repo if you want (needs Rust 1.99+ and the
 `cargo sunrise-mod` tool; the tool fetches the pinned SDK itself):
 
 ```sh
-cd smod && cargo sunrise-mod build   # target/sunrise-mod/letmein-1.2.1.smod
+cd smod && cargo sunrise-mod build   # target/sunrise-mod/letmein-1.2.2.smod
 ```
 
 ## Commands
@@ -211,7 +211,7 @@ not a cryptographic secret.
 
 ## Layout
 
-- `smod/`: the 1.2.1 native `.smod` (Rust crate on the Sunrise mod API):
+- `smod/`: the 1.2.2 native `.smod` (Rust crate on the Sunrise mod API):
   `src/engine.rs` is the shared logic with its unit tests,
   `src/lib.rs` the hooks, `sunrise-mod.toml` the manifest and pins.
 - `hmod/`: the frozen 1.1.8 `.hmod` source.

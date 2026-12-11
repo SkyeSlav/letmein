@@ -11,7 +11,7 @@
   <a href="https://github.com/SkyeSlav/letmein/stargazers"><img src="https://img.shields.io/github/stars/SkyeSlav/letmein" alt="Stars"></a>
   <a href="https://github.com/SkyeSlav/letmein/releases/latest"><img src="https://img.shields.io/github/downloads/SkyeSlav/letmein/total" alt="Downloads"></a>
   <a href="https://github.com/SkyeSlav/letmein"><img src="https://img.shields.io/github/languages/top/SkyeSlav/letmein" alt="Top language"></a>
-  <a href="https://github.com/starling-client/starling"><img src="https://img.shields.io/badge/Starling-0.9.1-1f1e48" alt="Built for Starling 0.9.1"></a>
+  <a href="https://github.com/starling-client/starling"><img src="https://img.shields.io/badge/Starling-0.9.2-1f1e48" alt="Built for Starling 0.9.2"></a>
 </p>
 
 Auto Login & Auto Register for Starling (Rust): logs you in
@@ -27,7 +27,7 @@ build is the `.smod` below — the `.hmod` is frozen at 1.1.8, see
 > **Releases:** grab the ready-built file from the
 > [latest release](https://github.com/SkyeSlav/letmein/releases/latest)
 > — no build needed. `letmein-1.2.2.smod` is the Sunrise native build
-> (SDK `814d486a`, game 26.3). It loads on Starling 0.9.1.
+> (SDK `814d486a`, game 26.3). It loads on Starling 0.9.2.
 
 - **Auto Login on Join** — when a password is saved for the server and
   account and consent is recorded for that server, it sends `/login`
